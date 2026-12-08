@@ -25,8 +25,8 @@ Computer Science graduate at Federal University of Uberlandia (UFU), Brazil. I f
 ### Snapshot
 
 <!-- DYNAMIC:START -->
-- Age: 25 years
-- Last profile refresh: 2026-12-07 17:58 UTC
+- Age: 26 years
+- Last profile refresh: 2026-12-08 05:59 UTC
 <!-- DYNAMIC:END -->
 - Location: Uberlandia, MG - Brazil
 
